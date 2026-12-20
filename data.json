@@ -92,14 +92,14 @@
     {
       "player": "Virat Kohli",
       "what": "ODI runs",
-      "now": 15342,
+      "now": 15449,
       "target": 18426,
       "holder": "Tendulkar",
-      "matches": 323,
+      "matches": 324,
       "unit": "ODI",
       "kind": "total",
       "note": "He has said the 2027 World Cup will be his last.",
-      "asOf": "16 Dec 2026",
+      "asOf": "19 Dec 2026",
       "feed": {
         "name": "V Kohli",
         "format": "ODI",
